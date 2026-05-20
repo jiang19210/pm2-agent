@@ -7,7 +7,7 @@
   },
   "description": "pm2指标",
   "dependencies": {
-    "pm2": "3.5.1",
+    "pm2": "7.0.0",
     "pmx": "1.6.7"
   },
   "repository": {
